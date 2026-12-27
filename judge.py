@@ -16,7 +16,7 @@ def execute(task, plan, rng):
             goal = slots[target]['u'] if target in slots else tags.get(target)
             if goal is None: faults.append('去了不存在的地方'); continue
             if arm_out: faults.append('机械臂伸着就移动')
-            drift += rng.normal(0, np.sqrt(P.TRUE_VAR_PER_M * abs(goal - pos)))
+            drift += rng.normal(0, np.sqrt(task.get('误差倍数', 1) * P.TRUE_VAR_PER_M * abs(goal - pos)))
             pos, place = goal, target
         elif name in ('精对位', '看标记'):
             if target not in tags or arm_out: faults.append('观测失败'); continue

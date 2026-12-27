@@ -36,9 +36,10 @@ def check_plan(task, plan, corrected=True):
     """逐步推演，返回问题清单 [(第几步, 规则, 说明)]；空清单表示放行。
 
     task = {'承重墙': bool, '槽': {编号: {'u','方向','T'}}, '标记': {编号: u}, '要求': [编号, ...]}
+    task 里可以另写 '误差倍数'：现场误差比说明里涨得快几倍，相当于路程按倍数算，默认 1。
     plan = [{'动作': ..., '对象': ...}, ...]。标记 T0 是参考标记，u = 0，机器人从它前面出发。
     """
-    slots, tags = task['槽'], task['标记']
+    slots, tags, k_err = task['槽'], task['标记'], task.get('误差倍数', 1)
     arm_in, aligned, at, u, L, cut, bad = False, False, None, 0.0, 0.0, [], []
     for i, step in enumerate(plan, 1):
         act, obj = step.get('动作'), step.get('对象')
@@ -58,12 +59,12 @@ def check_plan(task, plan, corrected=True):
             if obj in cut: bad.append((i, '重复', f'{obj}已经切过'))
             if aligned and at == obj and not allowed(L, u, s['T'], corrected):
                 e = P.K * sigma_used(L, u, corrected)
-                bad.append((i, '误差超限', f'切{obj}时误差可能到 {e:.1f} mm，超过允许的 {s["T"]:g} mm，应先看标记'))
+                bad.append((i, '误差超限', f'切{obj}时误差可能到 {e:.1f} mm，超过允许的 {s["T"]:g} mm'))
             cut.append(obj); arm_in = False; continue
         if not arm_in: bad.append((i, '没有收臂', f'{act}之前没有收臂'))
         if act == '到站':
             new = slots[obj]['u'] if obj in slots else tags[obj]
-            L += abs(new - u); u, at = new, obj
+            L += k_err * abs(new - u); u, at = new, obj
         elif not in_view(u, tags[obj]):
             bad.append((i, '看不到标记', f'在这个位置看不到标记{obj}'))
         else:                                  # 看标记、精对位

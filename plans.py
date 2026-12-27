@@ -20,13 +20,13 @@ def random_task(rng):
 def classic_plan(task, corrected=True):
     """经典规划：按次序切，误差检查不通过就先看标记，看不到就先去标记那里。切不了返回 None。"""
     S = lambda a, o=None: {'动作': a, '对象': o}
-    plan, u, L = [S('收臂'), S('精对位', 'T0')], 0.0, 0.0
+    plan, u, L, k_err = [S('收臂'), S('精对位', 'T0')], 0.0, 0.0, task.get('误差倍数', 1)
     for k in task['要求']:
         s = task['槽'][k]; near = min(task['标记'], key=lambda t: abs(task['标记'][t] - s['u'])); tu = task['标记'][near]
         if plan[-1]['动作'] == '切割': plan.append(S('收臂'))
-        if allowed(L + abs(s['u'] - u), s['u'], s['T'], corrected): L += abs(s['u'] - u); plan.append(S('到站', k))
+        if allowed(L + k_err * abs(s['u'] - u), s['u'], s['T'], corrected): L += k_err * abs(s['u'] - u); plan.append(S('到站', k))
         elif in_view(s['u'], tu): L = 0.0; plan += [S('到站', k), S('看标记', near)]
-        else: L = abs(s['u'] - tu); plan += [S('到站', near), S('看标记', near), S('到站', k)]
+        else: L = k_err * abs(s['u'] - tu); plan += [S('到站', near), S('看标记', near), S('到站', k)]
         if not allowed(L, s['u'], s['T'], corrected): return None
         u = s['u']; plan.append(S('切割', k))
     return plan

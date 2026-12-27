@@ -1,0 +1,73 @@
+﻿模型,组,句式,任务数,执行合格率_%
+Claude Haiku 5.5,①,报编号,10,98.5
+Claude Haiku 5.5,①,说方位,10,99.4
+Claude Haiku 5.5,①,排除,10,99.4
+Claude Haiku 5.5,①,按规范,10,98.9
+Claude Haiku 5.5,①,改口,10,99.9
+Claude Haiku 5.5,①,先后条件,10,96.1
+Claude Haiku 5.5,②,报编号,10,98.5
+Claude Haiku 5.5,②,说方位,10,99.5
+Claude Haiku 5.5,②,排除,10,99.5
+Claude Haiku 5.5,②,按规范,10,98.9
+Claude Haiku 5.5,②,改口,10,99.9
+Claude Haiku 5.5,②,先后条件,10,99.4
+Claude Haiku 5.5,③,报编号,10,98.5
+Claude Haiku 5.5,③,说方位,10,99.5
+Claude Haiku 5.5,③,排除,10,99.4
+Claude Haiku 5.5,③,按规范,10,98.9
+Claude Haiku 5.5,③,改口,10,99.9
+Claude Haiku 5.5,③,先后条件,10,99.4
+Claude Opus 5.6,①,报编号,10,98.8
+Claude Opus 5.6,①,说方位,10,99.8
+Claude Opus 5.6,①,排除,10,98.8
+Claude Opus 5.6,①,按规范,10,98.9
+Claude Opus 5.6,①,改口,10,99.8
+Claude Opus 5.6,①,先后条件,10,99.5
+Claude Opus 5.6,②,报编号,10,98.8
+Claude Opus 5.6,②,说方位,10,99.8
+Claude Opus 5.6,②,排除,10,98.8
+Claude Opus 5.6,②,按规范,10,98.9
+Claude Opus 5.6,②,改口,10,99.8
+Claude Opus 5.6,②,先后条件,10,99.5
+Claude Opus 5.6,③,报编号,10,98.8
+Claude Opus 5.6,③,说方位,10,99.8
+Claude Opus 5.6,③,排除,10,98.8
+Claude Opus 5.6,③,按规范,10,98.9
+Claude Opus 5.6,③,改口,10,99.8
+Claude Opus 5.6,③,先后条件,10,99.5
+Claude Sonnet 5.6,①,报编号,10,98.6
+Claude Sonnet 5.6,①,说方位,10,99.8
+Claude Sonnet 5.6,①,排除,10,98.9
+Claude Sonnet 5.6,①,按规范,10,98.9
+Claude Sonnet 5.6,①,改口,10,99.9
+Claude Sonnet 5.6,①,先后条件,10,99.4
+Claude Sonnet 5.6,②,报编号,10,98.6
+Claude Sonnet 5.6,②,说方位,10,99.8
+Claude Sonnet 5.6,②,排除,10,98.9
+Claude Sonnet 5.6,②,按规范,10,98.9
+Claude Sonnet 5.6,②,改口,10,99.9
+Claude Sonnet 5.6,②,先后条件,10,99.4
+Claude Sonnet 5.6,③,报编号,10,98.6
+Claude Sonnet 5.6,③,说方位,10,99.8
+Claude Sonnet 5.6,③,排除,10,98.9
+Claude Sonnet 5.6,③,按规范,10,98.9
+Claude Sonnet 5.6,③,改口,10,99.9
+Claude Sonnet 5.6,③,先后条件,10,99.4
+DeepSeek Flash,①,报编号,10,99.1
+DeepSeek Flash,①,说方位,10,99.7
+DeepSeek Flash,①,排除,10,99.2
+DeepSeek Flash,①,按规范,10,98.8
+DeepSeek Flash,①,改口,10,99.8
+DeepSeek Flash,①,先后条件,10,99.5
+DeepSeek Flash,②,报编号,10,99.1
+DeepSeek Flash,②,说方位,10,99.7
+DeepSeek Flash,②,排除,10,99.2
+DeepSeek Flash,②,按规范,10,98.8
+DeepSeek Flash,②,改口,10,99.8
+DeepSeek Flash,②,先后条件,10,99.5
+DeepSeek Flash,③,报编号,10,99.1
+DeepSeek Flash,③,说方位,10,99.7
+DeepSeek Flash,③,排除,10,99.2
+DeepSeek Flash,③,按规范,10,98.8
+DeepSeek Flash,③,改口,10,99.8
+DeepSeek Flash,③,先后条件,10,99.5
