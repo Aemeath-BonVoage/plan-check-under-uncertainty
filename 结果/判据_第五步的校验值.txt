@@ -1,0 +1,3 @@
+判据_第五步，写定时、正式试验之前：a2e76cdf46acf6d3055c11e1344a0f8c275192677333a21230cb9de1ecd2e65b
+第五步的程序 defer.py、station.py、part13_defer.py（同上）：d1bf3458a6131722a01c40b29c34ee93f8ee6005b789a01951c7251dd9da32d3
+第五步的参数 结果/第五步_参数.json（同上）：eda8a3ac7f82a14ead9d125341f647a1abff9aed3a51453a12b93c333fe8e2d2
