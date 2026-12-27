@@ -1,0 +1,2 @@
+判据_第四步，写定时、运行之前：bee474108256fa9fcd46d64c5802a9dd70cc86cd5e9c25ed09284c5c9751a9b1
+第四步的程序 chain.py、part10_chain.py（同上）：e7f0280282cc45f630faab7f5d6e4aea1d06ebd490108fd580f2787f192ac570
